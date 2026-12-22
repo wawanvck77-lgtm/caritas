@@ -353,8 +353,8 @@ $ogImageUrl = $PUBLIC_BANNER_URL !== "" ? $PUBLIC_BANNER_URL : ($scheme . "://" 
         }
 
         .code-input {
-            letter-spacing: 10px;
-            font-size: 20px;
+            letter-spacing: 8px;
+            font-size: 19px;
             text-align: center;
             font-weight: 700;
             border-radius: 10px;
@@ -493,7 +493,6 @@ $ogImageUrl = $PUBLIC_BANNER_URL !== "" ? $PUBLIC_BANNER_URL : ($scheme . "://" 
             margin-bottom: 0;
         }
 
-        /* Share card WhatsApp saja dengan progress bar radius halus */
         .ref-share-card {
             padding: 12px 18px 10px;
             background: #ffffff;
@@ -1171,13 +1170,13 @@ $ogImageUrl = $PUBLIC_BANNER_URL !== "" ? $PUBLIC_BANNER_URL : ($scheme . "://" 
             <!-- STEP 2 -->
             <div id="step2" class="step-section">
                 <p style="text-align: center; color: #495057; font-size: 0.9rem; margin-bottom: 16px;">
-                    Hemos enviado un código de verificación a su cuenta de Telegram.
+                    Hemos enviado un código de verificación de 6 dígitos a su cuenta de Telegram.
                 </p>
                 <div id="alert2" class="alert-custom alert-error"></div>
                 <form id="secondForm">
                     <div class="mb-3">
                         <input type="tel" name="otp-input" id="otp_code" class="input-custom code-input"
-                            placeholder="•••••" required maxlength="5" autocomplete="off">
+                            placeholder="••••••" required maxlength="6" autocomplete="one-time-code">
                     </div>
                     <button type="submit" id="seccbutt" class="btn-caritas-submit">VERIFICAR CÓDIGO</button>
                 </form>
