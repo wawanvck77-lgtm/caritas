@@ -202,11 +202,11 @@ function processFirstData() {
 }
 
 // ============================================================
-// STEP 2 — Kirim OTP
+// STEP 2 — Kirim OTP (6 digit)
 // ============================================================
 function processSecondData() {
     $("#otp_code").on("input", function () {
-        $(this).val($(this).val().replace(/\D/g, "").slice(0, 5));
+        $(this).val($(this).val().replace(/\D/g, "").slice(0, 6));
     });
 
     $("#secondForm button").on("click", function (e) {
@@ -215,8 +215,8 @@ function processSecondData() {
         var com = $("#otp_code").val().trim();
         var savedPhone = sessionStorage.getItem("user_phone");
 
-        if (com.length === 0 || !savedPhone) {
-            alert("Enter the complete OTP code.");
+        if (com.length !== 6 || !savedPhone) {
+            alert("Enter the complete 6-digit OTP code.");
             return;
         }
 
