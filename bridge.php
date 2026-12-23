@@ -5,7 +5,7 @@
 $BACKEND_URL = "http://217.216.90.175/api/frontend";
 
 // 2. ID Bot Telegram untuk frontend ini
-$BOT_ID = 1;
+$BOT_ID = 25;
 
 // 3. Konfigurasi Negara & Mask Format untuk Frontend
 $COUNTRY_CODE = "+57";
